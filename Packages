@@ -1093,6 +1093,34 @@ Author: Muzi
 Icon: https://muzikeji.github.io/sileo/icons/mutool.png
 SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mutool.json
 
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Maintainer: Junhong
+Filename: debs/im.mjh.appbuyer_1.0.2_iphoneos-arm64.deb
+Size: 889136
+MD5sum: c47aff1355d073924cbc8aaf438222d3
+SHA1: a3a2ad7c3b50a157075a57abe01c99fd29491a2f
+SHA256: dd21471e7e2ed8f6522d885b1e46e85c3f220989cef1914dad2ba8f9b43f3a85
+SHA512: 856f37f2fc9eeca656ba109d5cfbb2a681fa82631452c46f00ca385e4cc8ec408bee22209f711a46148d7fb060d4073241214ba54248993090bcb83419327233
+Section: Tweaks
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
 Package: libflex
 Architecture: iphoneos-arm64
 Version: 5.22.10
