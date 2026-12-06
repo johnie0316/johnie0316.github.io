@@ -106,6 +106,48 @@ Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
+Package: com.axs.deskcat
+Architecture: iphoneos-arm64
+Version: 5.2.0-7
+Maintainer: Axs
+Installed-Size: 628
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/com.axs.deskcat_5.2.0-7_iphoneos-arm64.deb
+Size: 53852
+MD5sum: 30d1d4aa671758ac2582bf713df9ac0a
+SHA1: 015c52e183b05ade46045ade5bcd747698cc9c2b
+SHA256: 3d22ecb6dc7747ba5ca28009f49b9a12e90656df65c240071757005f72fa7f0d
+SHA512: 261119e0eebcfe9c478193fb0696583e222f68d82a1ea38c49507c22c13ff000f440e877d4215264516a9dfb0ea4b537529992f77cdf1fc58f1a4ca7a0fab7dd
+Section: Axs-Tweaks
+Description: 把 macOS 那只 3D 桌面小猫搬到 iOS：SpringBoard 透明浮层，只吃猫身上那一小块触摸，敲键盘它会跟着按爪子。
+Name: 桌面小猫
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/deskcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/deskcat/js.json
+
+Package: com.axs.keyboardcat
+Architecture: iphoneos-arm64
+Version: 5.2.0-19
+Maintainer: Axs
+Installed-Size: 588
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.keyboardcat_5.2.0-19_iphoneos-arm64.deb
+Size: 76360
+MD5sum: 4dd3059ed1006068a305b42185d68d96
+SHA1: d74a7ab98ee05dc3fd1483e557fe4691c18406d6
+SHA256: 31877bdf788ed1acb79dbb7e2f8a69ac08af57909ad04d07bdffc4504771623c
+SHA512: 4c0afd37b896bb4825df9a9910f07d9325d8b6231c9f0e670e70fc29c804199dc19eaac57e9b1f2f1fcfc558be9da9ed8aec03734ba6a5407aab5e44b094ebda
+Section: Axs-Tweaks
+Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头。
+ * 按下不同位置的键，经典伸爪的小猫会转头看过去，瞳孔跟着按键和爪尖移动。收爪后回正，闲下来还会四处张望。
+ * 七种动画玩法：经典伸爪、小猫跳键、键帽探头、猫拳盖章、双爪合拍、尾巴扫键、猫耳弹泡。
+ * 在设置里可以把小猫调到原大小的 60%–150%，也可以换成橘猫、薄荷绿或莓果粉。选择「自动配色」可随系统深浅模式切换，并分别自定义身体、爪子、眼眶、瞳孔、胡须等部位的颜色。
+ * 支持系统键盘、百度输入法、微信输入法及其他输入法(自测)，可分别开启或关闭。
+Name: KeyboardCat
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
 Package: com.axs.ios16dao
 Architecture: iphoneos-arm64
 Version: 5.2.0-244
@@ -271,6 +313,25 @@ Author: Dhinak G <dhinak@dhinak.net>
 dev: dhinakg
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=preferenceloader2Data
 
+Package: com.nan.bindfs
+Architecture: iphoneos-arm64
+Version: 0.7.4
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+Depends: firmware (>> 14.0), preferenceloader
+Conflicts: mobilesubstrate (= 999)
+Filename: debs/com.nan.bindfs_0.7.4_iphoneos-arm64.deb
+Size: 54436
+MD5sum: d90d754aa4b79c98ca5e898327e1f82b
+SHA1: 40ad9499ac047f577f2007c06bd6d049879d1349
+SHA256: c792a550f4447f89d1a4133813685f0f727a293bec19fd5edfe99ecca3b05f6b
+SHA512: 9f9d2b6224e31d70eb8325adf2d0e4f05abf1fcc3995ea9d036eec519ec173cbaf274bc6c0c29b7e99a9be4b0042e6add1cdbac6adbb5d711a7e3fb22737a705
+Section: System
+Description: bindfs 挂载工具
+Name: mount_bindfs
+Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+
 Package: com.opa334.libsandy
 Architecture: iphoneos-arm64
 Version: 1.1.6-4
@@ -288,25 +349,6 @@ Tag: role::developer
 Name: libSandy
 Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Author: opa334
-
-Package: com.nan.bindfs
-Architecture: iphoneos-arm64
-Version: 0.7.3
-Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
-Depends: firmware (>> 14.0), preferenceloader
-Conflicts: mobilesubstrate (= 999)
-Filename: debs/mount_bindfs_0.7.3_iphoneos-arm64.deb
-Size: 53476
-MD5sum: 5e0432f8c7fad1578437a913b5f35c80
-SHA1: 8042297bd2d66cc2c169526add3ab62e88faf8da
-SHA256: 662b7de9411d95e64c176058130e47969d5f2c1aead835dcf367032c053c3184
-SHA512: 7d29ce721cdfed91e0ee6fb4c54348d1bfa8213085942af5571b9271e877f9bf0a606869f9f99727063ec8da8043176bde8ed2cb34d406852d18dfc501c214ea
-Section: System
-Description: bindfs 挂载工具
-Name: mount_bindfs
-Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
-Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
 
 Package: com.82flex.panoramicview
 Architecture: iphoneos-arm64
@@ -1073,6 +1115,65 @@ Description: AI tool within your hands.
 Name: Write Now
 Author: Lessica <82flex@gmail.com>
 
+Package: com.Axs.qujiankuaima
+Architecture: iphoneos-arm64
+Version: 3.5.6-1
+Priority: optional
+Maintainer: AssitDev
+Installed-Size: 3488
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.axs.qujiankuaima_3.5.6-1_iphoneos-arm64.deb
+Size: 537640
+MD5sum: 69e23c530267ed5c351d73ea5d43e87f
+SHA1: 32a4ad64f8226371051c4e5c2d90da1113b4bbf6
+SHA256: 7c3dd34911a4da3f7c65751a063d41f29d6f214120c834b4c6e3b5f1377e6159
+SHA512: 89afd2b87c50102b4686a2d23a2d3baff8698abf283ad611ab6b1dc42655392c26c0c3774bb4f8728e6b9ed75bf8d4bbb9fd7e3144c256409ba6568757f236be
+Section: Tweaks
+Description: 本机抓码清单 + 桌面悬浮入口 + 查件面板，数据只写本机 plist。
+ 通知投递 → 本机正则抓「取件码 / 取餐码 / 货架号 / 凭 XXXX 取件」及自定义关键词
+ → 识别菜鸟、丰巢、各家快递、美团 / 饿了么并归类去重 → 悬浮入口一键展开清单
+ → 点开清单：点一下复制、左滑已取 / 删除、筛选 → 剪贴板添加、新码顶部横幅。
+Name: 取件快码 Assit
+Author: AssitDev
+Icon: https://axs66.github.io/pro/icon/qujiankuaima.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/qujiankuaima/js.json
+
+Package: com.be-huge.bullet
+Architecture: iphoneos-arm64
+Version: 1.0.10
+Maintainer: 小菜
+Installed-Size: 1072
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Filename: debs/com.be-huge.bullet_1.0.10_iphoneos-arm64.deb
+Size: 205884
+MD5sum: 9d694d22c8774b8f4e595182fb880986
+SHA1: 69b22cf8861789df700d33b6f3b389dce813ac8a
+SHA256: 80abf310996cd6126e6b6a67306cb4fedde7ad95889d420b47b88cd08d53b134
+SHA512: 9d3627ba4734ab1ddb2b5f1a821c5ef36d776561df0aa39797626e7e156c420d813a65eb9ae46c32a06761463bc7f0d20683f429ac5f3ec034732077c4741ef7
+Section: Tweaks
+Description: bullet(弹幕通知)
+Name: bullet(弹幕通知)
+Author: 小菜
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
+
+Package: com.bvn.niceios.rl
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.bvn.niceios.rl_1.0.0_iphoneos-arm64.deb
+Size: 31652
+MD5sum: c9776bfbd06faa74522b90bf47d40df4
+SHA1: 05e213ecaea006496f306e688db60eb8e84258a3
+SHA256: 97bb0b5d54c6c791035c44fa7dbb0b382bdf3b15cc8703da2198aabf5c9d3f9b
+SHA512: 41be0d72f7291f6055d95ab0b1d8e38d0a5f66f195e93785562e8b80648a87bbdeff1990798b6f887c200c30d414cffaccc2c0dfc69e6bc0031865974dea6d79
+Section: Tweaks
+Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Name: NiceIOS 离线授权
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+
 Package: com.muzi.mutool
 Architecture: iphoneos-arm64
 Version: 2.2.83-1
@@ -1093,16 +1194,203 @@ Author: Muzi
 Icon: https://muzikeji.github.io/sileo/icons/mutool.png
 SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mutool.json
 
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.4.7
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.sharehotspotvpn.tweak_1.4.7_iphoneos-arm64.deb
+Size: 119100
+MD5sum: eac34afdf9d031cad95210be90313cae
+SHA1: a69f4c6cc9ecb00cfe0fb6f16c75cfe1dba81378
+SHA256: cb816c47242ad4a53c290f4ca80d98a6d1376e05f542fbf4f70dab28237e989f
+SHA512: 374be46aab85539a8f4efae115b802f4f223da545481c7f0f0710d636028cf4531fcc6b9500c4509a5f1316db74954abfa62b922ef5c894cdeab7bdfe88ee996
+Section: Tweaks
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sunny-guo.replace5gplus
+Architecture: iphoneos-arm64
+Version: 2.0
+Maintainer: Sunny-Guo
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.sunny-guo.replace5gplus_2.0_iphoneos-arm64.deb
+Size: 4228
+MD5sum: 0f6b8e903a818becf35782f300e8c94a
+SHA1: 9cffe02e6e3ab1c664f53170ffd96fdb8e863bd8
+SHA256: fcbb6b794f948b056cb741386f4b3caee8db1a52d29161e7ea3b60667a456ccd
+SHA512: 49e4c505bb1dba3958e68a03f4de34b613b4b222c5276130c7799302a62382b74ba0aa04551acd1f6e03791eac5442f09288f4e5fca1f2d2dc2feb7d634681e5
+Section: Tweaks
+Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay
+Name: Replace5GA
+Author: Sunny-Guo
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-3_iphoneos-arm64.deb
+Size: 264848
+MD5sum: 5874da56fd1fdf21e760324908e41294
+SHA1: e053843befcd0c1fddc3ddd9e2583eafc4e51246
+SHA256: cf5fe521892540414349d882c95744dce814784f3f1c7ba90d8d7316b4c3db4a
+SHA512: 3d8bf81e769b35116b2891e53e6c0942febdc52d901ec9ee7d40caca7d28ee5156715d59b2c8e7ca9d3905437648fc78ac5631b0ec8fea5548e799b538fd6d9a
+Section: Tweaks
+Description: cool！
+Name: CopylogX
+Author: wkk
+icon: https://huayuarc.github.io/icon/copylogx.png
+
+Package: com.wkk.glasssuitex
+Architecture: iphoneos-arm64
+Version: 1.1-0
+Maintainer: wkk
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_1.1-0_iphoneos-arm64.deb
+Size: 396544
+MD5sum: 096a1c3392447eac1fd6440a28f15a5b
+SHA1: ebd1292c4793453fdfdec6edf5a23b0c25169aa2
+SHA256: 6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed
+SHA512: 52e91991934bf3ae46f1ced6f36b1acb07d9317b84d3b829103bcec62d7e1346419fba9b3f65ccd88898c9bbc8ff34af62e2e135ecd91f705dfd904382044297
+Section: Tweaks
+Description: GlassSuiteX
+Name: GlassSuiteX
+Author: wkk
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64
+Version: 1.2-2end
+Maintainer: wkk
+Installed-Size: 604
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64.deb
+Size: 76628
+MD5sum: 5fc702d400658d0817e39aaf164366c5
+SHA1: 8ec2a9be3a61782175296eddcf8bdb7d2c09987e
+SHA256: ab461a3efd54dee23941927ef16c5243cb6fce20963163d38bd22fce73de0b97
+SHA512: cffde3c85980123dd1a548d6bdfbcdb3e41d5f2bfa9ba022831ca7422eda4837591d0d6a0eecccfc21bb374e16da52acba0a2bcea643d29f5664fbdb98f1f1a7
+Section: Tweaks
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardx.png
+
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wkk.onestepx_1.2-3_iphoneos-arm64.deb
+Size: 159564
+MD5sum: cd5a75e54a2c3429992d0bf52ac7fc97
+SHA1: decca7eb7a458d59f7c131016241ca15b871563d
+SHA256: 9ff0bcc8c9d089287d871776d8eabe3e2f7c2d60ed88e8fcac7aaa74d5109596
+SHA512: b0d0d46ab2abf34d8246d603f09d9199a712d061c28223eb22bf76dcc76b7524a71d451abac180c2ce295f4bf6fd43b7f12223622db27a992be8b215abf724fb
+Section: Tweaks
+Description: cool
+Name: OneStepX
+Author: wkk
+icon: https://huayuarc.github.io/icon/onestepx.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64
+Version: 1.5-8end
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/com.wkk.systembox_1.5-8end_iphoneos-arm64.deb
+Size: 596712
+MD5sum: 065b315834134829eebb82adccb47307
+SHA1: 316c644dbfe40ac531013c979bff74d6853d6a47
+SHA256: 86ada92c34ccf988691c513811e063f3e550ffc5ac586ea83d6e7d797df32be6
+SHA512: 6b991d14ae9491f8d6f08bbf3d8bf90d0e1f50e4382eca1cf89c3ead733daf0405476bb810cbcd675bddf413fa11868e555989d6b500af20bbf3b340537f5424
+Section: Tweaks
+Description: 系统军刀不支持15系统。
+Name: SystemX
+Author: wkk
+icon: https://huayuarc.github.io/icon/systembox.png
+
+Package: com.xybp888.callassist16.dopamine
+Architecture: iphoneos-arm64
+Version: 3.6.5
+Priority: optional
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Conflicts:
+Replaces:
+Filename: debs/com.xybp888.callassist16.dopamine_3.6.5_iphoneos-arm64.deb
+Size: 3711384
+MD5sum: 0ddef1ae3d37a2617fb41140bade6da0
+SHA1: 7464a4e7f12ef4919de6100a97e6e682e01340cb
+SHA256: 2685c75486e40c0a0c0be3e137c2c66147dfba7f9b0c8bfb42109081cf051433
+SHA512: f60b2308b8d3b05bb02aa58f0fa197a26dc183b698cfaae3b560a0eea72144dbdbad12b50f52950367d8f66ebd9534ff4134b94d0840374ba63ada5943e366f1
+Homepage:
+Section: Tweaks
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Name: 电话助手iOS16-正式版(Rootless)
+Author: xybp888
+dev: xybp888
+
+Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64
+Version: 2.0.0-334+rootless
+Maintainer: 泽哥有道理
+Installed-Size: 14916
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/com.zege.liquidglaze_2.0.0-334_rootless_iphoneos-arm64.deb
+Size: 5466332
+MD5sum: ca111254c001752dee2a8d3f3c6020ca
+SHA1: 6a57c443a8ecdcc8b53aed81def852c93b1bf84d
+SHA256: 69de3d725306d972ea675d600c3f418ef99128aa7383eb18f7037546437bdc86
+SHA512: e572ecebd9b57bea430ae0425a36721c048edaea4fd8ad30cdb18c9f4b2164c18ac77402bc3920f78f5da9431b26dcb630e6a584d4661e235a738553b7568ef2
+Section: Tweaks
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: hongguofn
+Architecture: iphoneos-arm64
+Version: 2.2.13
+Maintainer: Junhong
+Installed-Size: 16112
+Filename: debs/hongguofn_2.2.13_iphoneos-arm64.deb
+Size: 8237088
+MD5sum: d48a53cedc26c8b0ea421651fc825b2f
+SHA1: b12fe4f079cd38d10aa332afea59d793a2c82e25
+SHA256: 161d68b2ddc29425d44439cec6112bb6aaec07b688da9961b2fbaaabf73fd6bb
+SHA512: fdfa62764822c2c8981336abcbe97adc42cce0eb4f9a208d9da88e272651c17893fbbe62a98d30153d2b3a9e0682046d3e39433872a7fb879984dc4fda9161b1
+Section: Tweaks
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Name: 红果净化
+Author: Junhong
+icon: https://huayuarc.github.io/icon/hongguo.png
+
 Package: im.mjh.appbuyer
 Architecture: iphoneos-arm64
-Version: 1.0.2
+Version: 1.0.1
 Maintainer: Junhong
-Filename: debs/im.mjh.appbuyer_1.0.2_iphoneos-arm64.deb
-Size: 889136
-MD5sum: c47aff1355d073924cbc8aaf438222d3
-SHA1: a3a2ad7c3b50a157075a57abe01c99fd29491a2f
-SHA256: dd21471e7e2ed8f6522d885b1e46e85c3f220989cef1914dad2ba8f9b43f3a85
-SHA512: 856f37f2fc9eeca656ba109d5cfbb2a681fa82631452c46f00ca385e4cc8ec408bee22209f711a46148d7fb060d4073241214ba54248993090bcb83419327233
+Filename: debs/im.mjh.appbuyer_1.0.1_iphoneos-arm64.deb
+Size: 791400
+MD5sum: ccda4ad69cda89ffa2e2b42db900848e
+SHA1: abc33fd678a6841365d10e7fd3d8b8f244ce0ff7
+SHA256: 99698ac3856740b0a88f7b966d3028d9d65cd41c12117040c6b8bfee644ff851
+SHA512: 5784bb30dd9d5f1cb2de693b32c0b419693f18b6088033bb1acd2d9afaca4bbf1c046d304eefcfcdb744685dcbd2dae89f0b9f419751b523ec101e7dc640eac4
 Section: Tweaks
 Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
   在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
@@ -1110,16 +1398,31 @@ Description: 在系统商店购买流程中调整兼容性信息，辅助获取�
   1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
   2. 仅入库模式：只购买，不下载 App。
   3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
-  下载 App 测试环境：
-  iOS 16.3 roothide，iOS 26 roothide
-  再次重申
+  下载 App 测试环境：iOS 16.3 roothide，iOS 26 roothide
+  再次重申：
   低系统安装不了高版本 app！！！
   低系统安装不了高版本 app！！！
   低系统安装不了高版本 app！！！
-  新增长按“获取”按钮快速选择模式。
 Name: AppBuyer
 Author: Junhong
 icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: iya.banana.dynamicmusicbg
+Architecture: iphoneos-arm64
+Version: 1.0.17
+Maintainer: Banana
+Installed-Size: 588
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iya.banana.dynamicmusicbg_1.0.17_iphoneos-arm64.deb
+Size: 84762
+MD5sum: c49780e79e7f75cdc2a3e067261d507b
+SHA1: bc1880a0215d49160af87c9e2537d3c9c2276551
+SHA256: 193919ccacc4dc81602001c3ca9ac955f35bf055fb26d1683e28c9ba6cdf804b
+SHA512: 3e37b5807de70bc99c4b87f5adb005cc3dc7dd845bcedf3225ec14521f8a7c9269121225d2e9aa498fbf3fd764632087a58eb9bb9c3087a5acaa5fde670512bf
+Section: Tweaks
+Description: Animated colors and immersive album artwork for Lock Screen Now Playing on iOS 15 and later.
+Name: DynamicMusicBG
+Author: Banana
 
 Package: libflex
 Architecture: iphoneos-arm64
@@ -1210,26 +1513,6 @@ Description: 支付宝助手，优化支付宝碰一碰支付功能，改善碰�
 Name: 支付宝助手
 Author: colorblack
 Icon: https://huayuarc.github.io/icon/zfbpyp.jpg
-
-Package: hongguofn
-Architecture: iphoneos-arm64
-Version: 2.2.1
-Maintainer: Junhong
-Installed-Size: 5180
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/红果净化_2.2.1_iphoneos-arm64.deb
-Size: 2254272
-MD5sum: 2e8dca4eeb523b46986f908df73a55b9
-SHA1: 8bff5b129e745ac02f0a8106c3f7566f5d10d160
-SHA256: ff684eea36a37c9bb0c10f9a8979c3fba60a2563bd4f8c1fd9d1d3d27efab017
-SHA512: b62acf5ceb66c1d2fb8c9c64cc75acb207543669e6450a7d66b5aae7d0e68d2152033abcfb8c37d58d61c4a2a5f1a16688d853ec40f3a35a081cf0a4423125bd
-Homepage: https://hongguo.goforit.si
-Section: Tweaks
-Description: 兼容红果短剧与红果漫剧 7.4.1，提供界面净化、广告控制、倍速清屏与视频保存。
- 兼容红果短剧与红果漫剧，版本适配7.4.1，低版本可能存在兼容问题不再适配，请更新至7.4.1版本使用。
-Name: 红果净化
-Author: Junhong
-icon: https://huayuarc.github.io/icon/hongguo.png
 
 Package: com.wkk.wtvrbglauncher
 Architecture: iphoneos-arm64
@@ -1378,6 +1661,24 @@ Section: 嗨-系统
 Description: 让你的设备免受 DarkSword/Coruna 攻击！针对 WebContent 进程的 JSC 安全加固。通过配置 JavaScriptCore 选项，消除主要的漏洞利用原语（包括地址泄露/伪造对象 addrof/fakeobj、JIT 类型混淆、垃圾回收器 Use-After-Free）。该安全强化默认处于启用状态，无设置。如果使用真皮白名单RootHide，请去白名单勾选 com.apple.WebKit.WebContent。
 Name: lockdown(rootless)
 Author: roothide
+
+Package: com.Axs.kuropet
+Architecture: iphoneos-arm64
+Version: 1.10.14
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: debs/com.axs.kuropet_1.10.14_iphoneos-arm64.deb
+Size: 687076
+MD5sum: 582762738dceaf9fb96022a05b3f6fdc
+SHA1: f36f20af8d43aa3bb8945123b721f1bbd4304f8c
+SHA256: 43a6d732cf765d3b2cc8bacce0883ecc0fea85cbeba0606559268c4bc5d17a86
+SHA512: a23927ef5feb19dcff712d76ff8349db48d768de24e3580f1c5d75548fc595cd68933cf8bf8bbe2e8853049e32d011d94e47e2ae5aae3a7ee7b128a282bd894b
+Section: 微信插件
+Description: KuroCat桌宠（注入 com.tencent.xin 微信）。兼容 MonkeyPet KuroCat桌宠 JSON 素材规范，内置香蕉哥 + 和服狐娘 + 粉猫妹 + 紫猫妹 + 暗黑天使 五套素材；分层渲染 + 呼吸/眨眼/摇尾/睡觉，真实输入驱动手敲键盘与键帽高亮；wcplugins 插件归纳开关；Documents/KuroPet/ 可放自定义 JSON 素材。
+Name: KuroCat
+Author: 怂皮花蛋
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/kuropet/js.json
 
 Package: com.axs.wechatnotiavatar
 Architecture: iphoneos-arm64
@@ -1547,6 +1848,25 @@ Author: SOPPPra
 icon: https://sini921.github.io/repo/sileodepiction/icon/settingsrevamp.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/settingsrevamp/js.json
 Name: SettingsRevamp(rootless)
+
+Package: com.jiboteng.jiboyetai
+Architecture: iphoneos-arm64
+Version: 2.0
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
+Size: 3217240
+MD5sum: cbd8270faf39f40f4f1073293b6b5300
+SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
+SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+SHA512: 919b6cea0fa0d4a7274ae748177d2fdb62247d86c23a919077eeef44ea61be7a1d95721ea881b1cc365d464fc48f294e8e74d790f1abe4e8f91f7b03f8b45448
+Section: 越狱插件
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Name: 季伯液态 ios 27(rootless)
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 
 Package: cn.zqbb.fix120hz
 Architecture: iphoneos-arm64
@@ -1721,6 +2041,42 @@ Name: PanoramicView全景虚拟屏
 Author: 82Flex
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: com.dao.classicfolders3
+Architecture: iphoneos-arm64
+Version: 3.6.0.2
+Maintainer: sini921 & daodao
+Installed-Size: 3964
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: org.coolstar.classicfolders2, org.coolstar.classicfolders3, com.hk.classicfolders3.cn.rl, com.hk.classicfolders3.cn, com.ikilledappl3.autofolderclose-rootless
+Filename: debs/com.dao.classicfolders3_3.6.0.2_iphoneos-arm64.deb
+Size: 2900398
+MD5sum: 476e5b6dbb3b2513da8e69f05a6b9748
+SHA1: d337cd7abd6b872fa3ba002549e8de2e12a34952
+SHA256: 7217899d507efec9f18ef621acab927e4989dc52d18710bf72b0db0c912c2399
+SHA512: 2dca2b744ab5302da2ddeacc43a70e6b9471d9e15d11fe0db9c12b5a5b2019d26cb84a640c0f1b9e8c5b1f0099ec0a6d7fd9dd8ec0c911f573dc38614f68eeb8
+Section: 插件
+Description: CoolStar的经典文件夹3，基于开源定制。
+Name: ClassicFolders 3(rootless)
+Author: Lizynz & sini921
+SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/cf3/js.json
+
+Package: com.yourepo.axs.keyboardcat
+Architecture: iphoneos-arm64
+Version: 5.2.0-10
+Maintainer: Axs <qiaozhani000@163.com>
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.yourepo.axs.keyboardcat_5.2.0-10_iphoneos-arm64.deb
+Size: 52688
+MD5sum: f236278d5065e90d0fca776ae631c781
+SHA1: 205006c09b57e5240b4147f68bc473f404ecd86e
+SHA256: 7066a19aed0d47f707d411b0b49de21f065902c46b9a8659c4b8c33642352dbf
+SHA512: 2e45cde109f8a5b9a09694000a28de250b3ba01b0ed8e2ccafa45f6cf81ce2c4c2850d0448e024c694c6f8bf4ec9ba27c6af47669915761c6657fc643a4e0d70
+Section: 插件
+Description: 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。
+Name: KeyboardCat
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 
 Package: jp.uzra.aerial
 Architecture: iphoneos-arm64
