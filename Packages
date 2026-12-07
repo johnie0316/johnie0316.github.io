@@ -350,23 +350,6 @@ Name: libSandy
 Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Author: opa334
 
-Package: com.82flex.panoramicview
-Architecture: iphoneos-arm64
-Version: 0.22.7
-Maintainer: 82Flex
-Installed-Size: 1948
-Depends: firmware (>= 16.1), mobilesubstrate, preferenceloader
-Filename: debs/82分屏_0.22.7_无根.deb
-Size: 359060
-MD5sum: ab19192743bb175669abc81fa7ca2e82
-SHA1: a899432d5b57e10ff14a8272eb17624c220e8779
-SHA256: 465769b3e7128a4f3d76740f9229175b7fbb14fb8408d192c0a0f7d40dd14ba5
-SHA512: e91a1215fb9e3f0b04138214edfff21015c1d1a31740f9996ca2aca539fe57bee7b48f2094256f423ec6c1c272bbb10f5f3488087c27bc971eb4574ca82d0ef2
-Section: Tweaks
-Description: Two apps, full size, one swipe apart.
-Name: PanoramicView
-Author: 82Flex
-
 Package: com.charlieleung.liquidify
 Architecture: iphoneos-arm64
 Version: 1.3.8+repair.test3
