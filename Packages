@@ -1480,6 +1480,26 @@ Icon: https://repo.cypwn.xyz/packages/Aerial-Rootless/icon.png
 Name: Aerial
 Author: uz.ra
 
+Package: xyz.cypwn.myrtle
+Architecture: iphoneos-arm64
+Version: 1.5.2k
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Filename: debs/xyz.cypwn.myrtle_1.5.2k_iphoneos-arm64.deb
+Size: 6311348
+MD5sum: b2ba4754dff0d29da69847950ef122b5
+SHA1: 157df9ae530c79e58a2ab4504ae0ffcc7f7e67a3
+SHA256: d9ebc89a6ffac34f0abc8a516722fcae2508697eafb7b74684a89db5ed63f9da
+SHA512: 65d38c6a304c868371b4f55b5e30a634e05c2bd93c201c92afbe683aa244102003eb5eef38dcc9b9b872a7927ced23041a3097fc9483ef6caaed09fcc7879a05
+Section: Tweaks
+Description: Ultimate control over your device through multitasking.
+Depiction: https://repo.cypwn.xyz/depiction/3694
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3694
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Name: Myrtle
+Author: mafu
+
 Package: com.squidforce.doubletapflipcamera
 Architecture: iphoneos-arm64
 Version: 1.1
