@@ -1321,6 +1321,22 @@ Name: SystemX
 Author: wkk
 icon: https://huayuarc.github.io/icon/systembox.png
 
+Package: com.xx.translomatic2026
+Architecture: iphoneos-arm64
+Version: 1.0
+Maintainer: xx
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.xx.translomatic2026_1.0_iphoneos-arm64.deb
+Size: 132808
+MD5sum: 795158a36445a829ab3eb8c99e04188c
+SHA1: 6cc13fd03400fadc1b97428791f8355c26abfba8
+SHA256: 2d24c6dbd7cf7d9de21846c4fff52580cd7a3d3aa3090bebc18903e6a1de9218
+SHA512: 58c61cd461baba8d8fb54a1b8bfc80f347c8093de5b66970c1974d0d47892bde9a8e65df450d0dabbae206731a81a4ab00fe1f95348f14593bcfdabb012aa5c5
+Section: Tweaks
+Description: 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配的 App 包括 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram 和 X。其他 App 仅支持通过输入框调用。
+Name: xx翻译服务
+Author: xx
+
 Package: com.xybp888.callassist16.dopamine
 Architecture: iphoneos-arm64
 Version: 3.6.5
@@ -1479,6 +1495,24 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3630
 Icon: https://repo.cypwn.xyz/packages/Aerial-Rootless/icon.png
 Name: Aerial
 Author: uz.ra
+
+Package: xyz.cypwn.k2gecamen
+Architecture: iphoneos-arm64
+Version: 1.1.3k
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Filename: debs/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64.deb
+Size: 3773516
+MD5sum: 472fcbd83bbfa981602ff5399a9f0766
+SHA1: 3b0105bda56475809dcd61c1f37d161486e99dbf
+SHA256: e458c1bb0d90a26aa04e49ac395a510ad4e030aa28e6357f8fc0c008e614a248
+SHA512: 52c8263dd5aae9a539b480dda9bb7daa4c58fcd264a226e1ec4bb603f43f0798cc6cf28259e42ee8f26375f774cb28e07d7d09ca2c413ce78b4b845d9924fa3b
+Section: Tweaks
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Author: mafu
 
 Package: xyz.cypwn.myrtle
 Architecture: iphoneos-arm64
@@ -1753,6 +1787,25 @@ Section: 杂七杂八
 Description: 适合xina和多巴胺越狱的插件及其配置的一键备份恢复工具，非常的不错，感谢预言小猫。本插件使用方法：Filza进入/var/mobile/Documents/tweak_tool/目录，运行“一键备份和恢复工具.sh”文件即可，非常的简单，傻瓜式操作！插件也会保存在这个目录里！
 Name: TweakTool插件备份-Rootless
 Author: 预言小猫
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: byg.iosios.net.colorfulwallpaperx
+Architecture: iphoneos-arm64
+Version: 5.8.1k
+Maintainer: 搬运工
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: wiki.qaq.colorfulwallpaperx
+Filename: debs/byg.iosios.net.colorfulwallpaperx_5.8.1k_iphoneos-arm64.deb
+Size: 2557960
+MD5sum: fe3ceba95b9fcf8fd4855208d0024c5f
+SHA1: 2b5c0fcc6ccddf93903db5bb02bd291acadaa875
+SHA256: 6c68265cfd65cb27bb62e9a743b7777f624967a8b8640602236525d5ea19cb64
+SHA512: c61e2f4b6f7a6f2ce64d74fc517c46536ae6c92b972844fd71f0818f106d93569a817b2b0c5c0fadbe9654f729c64178e9ee142d33ec710011aa7b14cb7b6b88
+Section: 杂七杂八
+Description: Dynamic wallpaper with colorful effects.付费插件，动态壁纸，小伙伴们可以试试，应该还不错。
+Name: Colorful Wallpaper X动态壁纸
+Author: Lessica
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
@@ -2043,6 +2096,25 @@ Section: 插件
 Description: 点击AppStore帐户页面左上角图标快速切换账号。
 Name: StoreSwitcher2(rootless)
 Author: subdiox
+
+Package: byg.iosios.net.dynamic120hz
+Architecture: iphoneos-arm64
+Version: 3.3.3-3k
+Maintainer: 搬运工
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: com.zqbb.dynamic120hz
+Filename: debs/byg.iosios.net.dynamic120hz_3.3.3-3k_iphoneos-arm64.deb
+Size: 548138
+MD5sum: 492d34206bc3db976e0ffa1460b33689
+SHA1: 0c8fc2ef169f008f5e2d02f3c1b3876ed56a619b
+SHA256: 98a879e445aacf2ba78b25f9cfe4967a9d09db04c3dc5906b1cd9483c093301a
+SHA512: aee3942cc51b8255ef89754492969946f0e45bba234d71f1e846ea3ca2c158024632aa80bbe4c09f2f036bbbf36f973d854494d7c75b757dfce57aa744a9b3b5
+Section: 插件
+Description: Unlock dynamic refresh rate from 80hz to 120hz付费插件。一款解锁120Hz插件，不知道有没有效果，可能会增加耗电量，如果体验有问题，可以去购买正版试试。有能力的就买正常，支持作者，没能力的随你。
+Name: Dynamic真皮120hz
+Author: zqbb
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: byg.iosios.net.panoramicview
 Architecture: iphoneos-arm64

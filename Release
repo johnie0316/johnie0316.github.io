@@ -9,8 +9,8 @@ Description: johniechan
 Support: https://johnie0316.github.io/
 Icon: https://johnie0316.github.io/CydiaIcon.png
 MD5Sum:
- 689b8cb0b77dfabbfab5e19bdcb13e0c  102356 Packages
- 59bb2d55a7843f5fa0e5f4b8e72c661c  43335 Packages.gz
+ eae9069fbf86370f9f37d1a013efc5a1  105840 Packages
+ b820f2bfdd6657a21102729576fdb30f  44676 Packages.gz
 SHA256:
- 1600b703ef6349250f1dc0ea08559123fee2d03c0afe0f5aab1d535314504d7e  102356 Packages
- 3248919431fa7abbf8126f82c47954e350e21eee7e5be1d3fd116df422cb0560  43335 Packages.gz
+ e4b325d9182c43c1457ccd9f49c17f44f4a9a7542b37c0f36c3324e8e75baec5  105840 Packages
+ 8d7694a5212a379c46c8e020e6cb0fe2c55491033003c6ef6629683b2e2dc574  44676 Packages.gz
