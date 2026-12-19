@@ -2135,6 +2135,25 @@ Author: 82Flex
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: com.Axs.gracesplit
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Maintainer: Axs
+Installed-Size: 1780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.axs.gracesplit_1.0.0_iphoneos-arm64.deb
+Size: 363476
+MD5sum: 4e24e70fa388278f527c6eea3fce2a72
+SHA1: 28ed4e580792aa6ff9667775f5af7f850261bf95
+SHA256: dbd26e6eea8adadb4dc3fe25e7b72e8b8f4bd2ae0fd6c52886d43ae0a6be2d7f
+SHA512: d69c75390a21767f1b2a2017c8f55360e623f35c305ea697c0f5c5cc91925ae90fb0adfa317ff24553685eaef8907b13a225d1d3a7bfa167ce70c91a7b022cfb
+Section: 插件
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合 GraceScript 可在浮窗里后台跑脚本
+ * 免费授权QQ群：678055716
+ * ✈️频道：@wxfx6
+Name: 优雅分屏
+Author: ✈️频道:@wxfx6
+
 Package: com.dao.classicfolders3
 Architecture: iphoneos-arm64
 Version: 3.6.0.2
