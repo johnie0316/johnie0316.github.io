@@ -1157,6 +1157,24 @@ Name: NiceIOS 离线授权
 Author: BVN
 Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
 
+Package: com.minis.rainbowkeyboard
+Architecture: iphoneos-arm64
+Version: 1.0.26~lite73
+Maintainer: MoWang
+Installed-Size: 12884
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.minis.rainbowkeyboard_1.0.26_lite73_iphoneos-arm64.deb
+Size: 5884748
+MD5sum: 5e57c0afdba6812eb92289d7d54fec1e
+SHA1: f5db409eb3a6a95a40b665f6856d5b55c62adeca
+SHA256: 88705e990a5af2e69e95d72a9f53be24801a85cf6d9fb5028b66ebaaf737c8f4
+SHA512: 64531b71d7383f97580110d074cf118a742f0e28d8be49663f1140912d8d195879c8494df200a7ce2ec4406abd7c9d23071980e8e9c721bdb6ec3687b8c17c39
+Section: Tweaks
+Description: 23 款主题，支持原生与微信输入法、琉璃底光和快捷工具栏。
+ 双排工具栏支持编辑、系统与 QuickLaunch 扩展工具，轻点直接执行。
+Name: 彩虹键盘 · 轻量版
+Author: MoWang
+
 Package: com.muzi.mutool
 Architecture: iphoneos-arm64
 Version: 2.2.83-1
@@ -1570,6 +1588,35 @@ Description: 支付宝助手，优化支付宝碰一碰支付功能，改善碰�
 Name: 支付宝助手
 Author: colorblack
 Icon: https://huayuarc.github.io/icon/zfbpyp.jpg
+
+Package: com.erik.edgering.rootless
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 2246
+Provides: com.edgering.tweak
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Conflicts: com.edgering.tweak, com.erik.edgering.roothide, com.erik.edgering.rootful
+Replaces: com.edgering.tweak
+Filename: debs/来电流光_1.2.0_Rootless.deb
+Size: 787378
+MD5sum: 9fb297f6d532400cca142badbd24bc2a
+SHA1: 5d9b4b8d82bb16b1606711d66a67b284676a7732
+SHA256: 0bdfacca36bb50114a55f811ae8064ed7d1f19b0fe95b6ebf1c1f7e1b75625f7
+SHA512: 7ae98b55b6a7eee59eee86913ade25ed35021dbbd2dbef4eebc761b5bafb720919eda9bfbef8ff37687fd97756586e3f53bbde8cf40a7bf7a91345e72251eafe
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=edgeringDp
+Section: Tweaks
+Description: 自定义来电边缘灯效，支持主题、渐变配色和智能渐强。 Customize incoming call lighting with themes, gradients and smart escalation.
+ 内置八套动态主题与五种动画，支持 2–6 色渐变、联系人专属效果、三段智能渐强、重复来电增强及实时预览。
+ .
+ Choose from eight themes and five animations. Customize gradients with up to six colors, set per-contact effects, preview changes live and highlight repeat calls with three timed stages.
+Tag: purpose::extension
+Author: Erik <angelwenky@gmail.com>
+Name: 来电流光(EdgeRing)
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=edgeringDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: angelerik
+Icon: file:///var/jb/Library/PreferenceBundles/EdgeRingPrefs.bundle/Icon@3x.png
 
 Package: com.wkk.wtvrbglauncher
 Architecture: iphoneos-arm64
