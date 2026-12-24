@@ -609,6 +609,25 @@ Name: Dock美化
 Author: 搞机群友:三叶草 <qiaozhani000@163.com>
 Icon: https://raw.githubusercontent.com/xiaowang7799/DockBeauty/main/AxsDockBeautyPrefs/Resources/icon@2x.png
 
+Package: cn.zqbb.hello.memorystatus
+Architecture: iphoneos-arm64
+Version: 3.9.0-7
+Maintainer: zqbb
+Installed-Size: 11488
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/HelloMemoryStatus_3.9.0-7_rootless_iphoneos-arm64.deb
+Size: 3070518
+MD5sum: f41fcf5aa016e19e4e663c719d4d9536
+SHA1: 1b2fa06d65cea787fb77fa9ac7f88551b031a674
+SHA256: d98325890a35bf1ea65bbaa98a42cb935431f832a84e4e7adbaed155e1de7adb
+SHA512: 3a3fdfb30dad9651875a00fd643a3427c621e3ac527925a1dd5120f05952af0b2b108ec722b054319956290c4c5139f143457ed1c6a0dc7731de5c05149193ff
+Section: Tweaks
+Description: Set memorystatus to avoid being killed by the system. Rootless (Dopamine /var/jb) conversion, keeps original entitlements.
+Name: Hello Memory Status
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+
 Package: cn.zqbb.disupdateapp
 Architecture: iphoneos-arm64
 Version: 2.0.0-6
