@@ -628,46 +628,6 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
 
-Package: cn.zqbb.disupdateapp
-Architecture: iphoneos-arm64
-Version: 2.0.0-6
-Maintainer: zqbb
-Installed-Size: 692
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
-Filename: debs/Hello_App_2.0.0-6_iphoneos-arm64.deb
-Size: 129852
-MD5sum: 325eb5484713268305bdb21addb8adbf
-SHA1: e9e2faddcf01dabf277b3b4d1c2e5c46cdacd409
-SHA256: e2a4639113f72511507301ddbadb6fb5967d45cb43faed1a5786f5c7bd83b03e
-SHA512: 4699bf39d899889df427944975add7593d731ef0e8dd2bbca8a38d958454b586dcb63f216824343be97d6458baf532c4c215be4a15684339df67d109dd7cd644
-Section: Tweaks
-Description: 屏蔽App Store更新提示(Block App Store Updates)!
-Name: Hello App
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.disupdateapp
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.disupdateapp
-
-Package: com.zqbb.limitcharging
-Architecture: iphoneos-arm64
-Version: 1.0.8
-Maintainer: zqbb
-Installed-Size: 248
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Conflicts: zp.limitcharging.rootless
-Filename: debs/Hello_Charging_1.0.8_iphoneos-arm64.deb
-Size: 19216
-MD5sum: 8a4ab859d0f12439ece3437e028044f8
-SHA1: 72c22ee9531f77004dfb960cd3685a232acc271e
-SHA256: e3cdb209ad37704f91d134b75c4bd4451ae9d4e8d19f2963704bb37387af4b8c
-SHA512: 0adcd96106a949903e20fff89c8be47a8b8aea8c13faf5b6a37aeba1e866ed1c9d164eb0c9585da3ad58a7c9bec0d1375bc0b0bca0b6b1419aa4e670c3701b40
-Section: Tweaks
-Description: Hello Charging (限制充电)
- - Wi-Fi Not Disconnected on Lock Screen (Standby consumes 5% more power)
- - 锁屏不断Wi-Fi(待机多费电5%)
-Name: Hello Charging
-Author: zqbb
-SileoDepiction: https://rootless.002599.xyz/web/com.zqbb.limitcharging
-
 Package: cn.zqbb.hellospeed
 Architecture: iphoneos-arm64
 Version: 1.2.2
@@ -758,32 +718,6 @@ Name: MutePlay
 Author: uz.ra
 Icon: https://axs66.github.io/pro/icon/muteplay.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/muteplay/js.json
-
-Package: com.xybp888.noapplemobilerepair
-Architecture: iphoneos-arm64
-Version: 0.0.1-103
-Maintainer: xybp888
-Installed-Size: 152
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/No_Apple_MobileRepair_0.0.1-103_iphoneos-arm64.deb
-Size: 10880
-MD5sum: beb1f97e87c0628cc87df13045366ff6
-SHA1: 8421b294252b3813ba980295e38823c887b4e6b9
-SHA256: d63b45af2dadbc0d4a2c78442753277cd35f5efcd38a37d6db700cf04adfaa8b
-SHA512: 00cacce0b024e393a38d8409eb4ae8242bffe19ec365601920599a775245a6e744516f0b80fe57bfd5327d55c10e5aab56fed03f56586d98ce71fe502d430fa9
-Section: Tweaks
-Description: No Apple MobileRepair
- (禁止在设置页面显示维修记录,例如更换电池的提醒,屏幕等)
- 本插件免费使用,安装即可生效,无设置!
- 本插件在 16.5 多巴胺越狱环境下测试通过,其他系统自行测试
- 1.更换第三方电池后，开启显示正常电池健康值。
- 2.屏蔽关于本机显示未知部件记录。
- 3.屏蔽设置显示红1以及电池更新提醒信息。
- 4.屏蔽设置系统OTA 升级显示红1提醒信息
-Name: No Apple MobileRepair
-Author: xybp888
-Depiction: https://apt.htv123.com/view/159
-SileoDepiction: https://apt.htv123.com/sileo/159
 
 Package: com.0xkuj.notificationsgroupcounts
 Architecture: iphoneos-arm64
@@ -1117,6 +1051,25 @@ Description: AI tool within your hands.
 Name: Write Now
 Author: Lessica <82flex@gmail.com>
 
+Package: com.Axs.glasssuitex
+Architecture: iphoneos-arm64
+Version: 2.0-9
+Maintainer: 陈庆
+Installed-Size: 7700
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.axs.glasssuitex_2.0-9_iphoneos-arm64.deb
+Size: 2638600
+MD5sum: 55c6ba3d3e900f613d008b1bf5ac0373
+SHA1: b2071fb0771d69aa6dcab22331f8c7e8cec22e16
+SHA256: 426897bdf9293345c443f26fa4b05bd66bb37d96fa604197f70d79d3832dc175
+SHA512: 00ceec9837ef83dc73680c9f65d39fb6cfba53e048c776b548608c8c059f85d7ba2500d9e320a1709dcb484a83342187a766224c3df9c2165c4b4b0556a7a857
+Section: Tweaks
+Description: Chen Qingge's Jigou plugin, no matter what junk it is, dares to sell it for 588 yuan? ?
+Name: GlasscapeX
+Author: 陈庆
+Icon: https://axs66.github.io/pro/icon/glasssuitex.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
+
 Package: com.Axs.qujiankuaima
 Architecture: iphoneos-arm64
 Version: 3.5.6-1
@@ -1213,26 +1166,6 @@ Name: MUtool(rootless)
 Author: Muzi
 Icon: https://muzikeji.github.io/sileo/icons/mutool.png
 SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mutool.json
-
-Package: com.sharehotspotvpn.tweak
-Architecture: iphoneos-arm64
-Version: 1.4.10
-Maintainer: zhuifeng
-Installed-Size: 1200
-Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.sharehotspotvpn.tweak_1.4.10_iphoneos-arm64.deb
-Size: 122344
-MD5sum: b9a09311be23a262874b8312aa14dec3
-SHA1: 6707284c4d8ec4d989e9506937ebf9d81cc8595c
-SHA256: 3769852a41cca92a95e625e21b9dae3a1deb61f14100f3f4e46a2083e2b3d52f
-SHA512: 34fb3901764e5b86caa9043e3fe8d27f914e8529c195f2cdaa7bea74d50af4708a18aee500ff1cc2803ccec24773d99af6c786957caf80f6593af7c891135858
-Section: Tweaks
-Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
-Name: VPN热点共享
-Author: zhuifeng
-Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.sunny-guo.replace5gplus
 Architecture: iphoneos-arm64
@@ -2010,49 +1943,6 @@ Name: 季伯液态 ios 27(rootless)
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 
-Package: cn.zqbb.fix120hz
-Architecture: iphoneos-arm64
-Version: 3.3.3-6
-Maintainer: zqbb
-Installed-Size: 6188
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist
-Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
-Filename: debs/Hello_120Hz_3.3.3-6_iphoneos-arm64.deb
-Size: 1810340
-MD5sum: 8770f0f80f0885e1fb9b200e0d7cde90
-SHA1: 02a64e3fc7a444c97c51eabe3ebb0b90f14ef31f
-SHA256: e5c8d7ddf584c69ceff41455f9bad5dafb9cf5586a0460bad7ae1d8675792c08
-SHA512: bae248ca343bdf402f9e81ea602c1828207cf3bc9c193c6ef595df6582f9556f4517f802a671a6be93912372ba718cc5c043cda1ac040e72be56c8fab86e181e
-Section: 插件
-Description: 
- - Unlock dynamic refresh rate from 80hz to 120hz
- - .
- - 解锁动态刷新率80hz到120hz.
-Name: Hello 120Hz
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
-
-Package: cn.zqbb.holdcpu
-Architecture: iphoneos-arm64
-Version: 2.3.5-5
-Maintainer: zqbb
-Installed-Size: 3676
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
-Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
-Filename: debs/Hello_CPU_2.3.5-5_iphoneos-arm64.deb
-Size: 1296660
-MD5sum: cdca6d0bd428f50074ad728d72e3d631
-SHA1: 89f9b967cbfc23f0e159f6bbee81053f92335492
-SHA256: be2f34a74df3539dac2b1efbe944237a04e1a189c5ae3cf8233c152e3988d4bf
-SHA512: ca14e49adf68b2ac802cc881bfd8187faa5f9d03fbd91231ddacb8a7a00b958975923ac092d478539d295e70ac19005b0dab6a4cb6ea908af49b1e15f0c881f2
-Section: 插件
-Description: (解除温控) (锁定低电量CPU频率)
-Name: Hello CPU
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
-
 Package: com.axs.pancake
 Architecture: iphoneos-arm64
 Version: 2.3
@@ -2186,15 +2076,15 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: byg.iosios.net.panoramicview
 Architecture: iphoneos-arm64
-Version: 1.2.1k
+Version: 1.2.8k
 Maintainer: 搬运工
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/byg.iosios.net.panoramicview_1.2.1k_iphoneos-arm64.deb
-Size: 1589472
-MD5sum: 04e060e3cded767755a8cfc5171c8ac5
-SHA1: 47ec57e1da7b19409466144978a4b6f136752bf0
-SHA256: 1145555fbdc523a9d20c14328212701d09cef04ff4c1f8c29e87dc27fe25d1a5
-SHA512: 7a6e5611479715bdf5c8020c7d128cb8f485b1d1f3d48c4aed707144893ea0916ae8f75ac6c76e3436cd29c176ef06ebbae2349d5644ace3e8da5fbf6c4fdca6
+Filename: debs/byg.iosios.net.panoramicview_1.2.8k_iphoneos-arm64.deb
+Size: 1751898
+MD5sum: 34797c8b04d0d3a47fa64188c9f901ca
+SHA1: bcb9f03757b4ad53c6b45e8b7d0a6a919144a438
+SHA256: 954b74e75bbc1125391fff1d9c7ec7618ed2eb2bb4b14b2730e997ae5b5c024e
+SHA512: 6248dfdb19309231de689f225302cb9edc1afe8f0ea2a1da9c1e6cd9a77fddc812e837a550b3e807debadffc6464373be6022332e84e51737e3b54159b30a581
 Section: 插件
 Description: Two apps, full size, one swipe apart. (Cracked by spy_g)我们把 OnePlus 开创的 “全景虚拟屏”带到了iOS 上。此插件支持 iOS 15-26 无根或隐根越狱。有能力的请支持正版，没能力的自行决断！
 Name: PanoramicView全景虚拟屏
@@ -2282,6 +2172,26 @@ Author: 清野
 Depiction: https://xingdong-rootless-page.app.workbuddy.host/?sharecode=INZZ22O2D5
 SileoDepiction: https://xingdong-rootless-page.app.workbuddy.host/depiction.json?sharecode=INZZ22O2D5
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.4.10
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.sharehotspotvpn.tweak_1.4.10_iphoneos-arm64.deb
+Size: 122344
+MD5sum: b9a09311be23a262874b8312aa14dec3
+SHA1: 6707284c4d8ec4d989e9506937ebf9d81cc8595c
+SHA256: 3769852a41cca92a95e625e21b9dae3a1deb61f14100f3f4e46a2083e2b3d52f
+SHA512: 34fb3901764e5b86caa9043e3fe8d27f914e8529c195f2cdaa7bea74d50af4708a18aee500ff1cc2803ccec24773d99af6c786957caf80f6593af7c891135858
+Section: 插件
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.yourepo.axs.keyboardcat
 Architecture: iphoneos-arm64
