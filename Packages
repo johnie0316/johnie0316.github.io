@@ -2094,22 +2094,22 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64
-Version: 1.6.1-5+h2l1
+Version: 1.6.1-5
 Maintainer: zqbb
-Installed-Size: 10706
-Depends: iya.banana.hide2less.compat (>= 0.1.0)
-Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_h2l1_iphoneos-arm64.deb
-Size: 4513404
-MD5sum: 95f4ca27cd4fe3e9de50612ce159b8e9
-SHA1: 2fa7b28d473a7235c186560d42f5f6fa141a5941
-SHA256: 22d493896b41d01ce8b630761a541afe276a5f11130c17a14147ff2b4e323ec5
-SHA512: 7278eee484962b034ab047b279e7961f889aa0614b455cda371f4e78fa23e6d01aa87262ef3f51485404ac57086f983325c593ccf14a9d9aa84d4b357cbeeea1
+Installed-Size: 10780
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_rootless_iphoneos-arm64.deb
+Size: 2963046
+MD5sum: 88258443045c9e5ada86bf39ead34150
+SHA1: 547d140233688f5213b9febc672a85e572b018b3
+SHA256: 1d5c2cfe155cfe8e8f71954bb3d5a9280d5c3210611b930a2fd28a12dd73d931
+SHA512: 06a78ce41c3905ccfdeff327da7a9297160e451070f16f7072353734e6b2ecd20f8eb842b8b1c6158a09a05a3c97cda391462fa216d3228ebd743f9d62efe50f
 Section: 插件
 Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Name: HelloBundleID
 Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid
-Name: HelloBundleID
-Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
 
 Package: com.Axs.gracesplit
 Architecture: iphoneos-arm64
