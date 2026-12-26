@@ -2092,6 +2092,25 @@ Author: 82Flex
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64
+Version: 1.6.1-5+h2l1
+Maintainer: zqbb
+Installed-Size: 10706
+Depends: iya.banana.hide2less.compat (>= 0.1.0)
+Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_h2l1_iphoneos-arm64.deb
+Size: 4513404
+MD5sum: 95f4ca27cd4fe3e9de50612ce159b8e9
+SHA1: 2fa7b28d473a7235c186560d42f5f6fa141a5941
+SHA256: 22d493896b41d01ce8b630761a541afe276a5f11130c17a14147ff2b4e323ec5
+SHA512: 7278eee484962b034ab047b279e7961f889aa0614b455cda371f4e78fa23e6d01aa87262ef3f51485404ac57086f983325c593ccf14a9d9aa84d4b357cbeeea1
+Section: 插件
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid
+Name: HelloBundleID
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+
 Package: com.Axs.gracesplit
 Architecture: iphoneos-arm64
 Version: 1.0.0
