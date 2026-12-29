@@ -1129,6 +1129,24 @@ Name: NiceIOS 离线授权
 Author: BVN
 Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
 
+Package: com.johnie.islandbadge
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Priority: optional
+Maintainer: johnie
+Installed-Size: 291
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit
+Filename: debs/com.johnie.islandbadge_1.3.0_iphoneos-arm64.deb
+Size: 61630
+MD5sum: b5201a83b3886bb676d413705ccb3986
+SHA1: ca722137ca5309330f5b979809266a00871eb45b
+SHA256: f01105f217da2de779ff3ba6697b16c20d34de2cbad1d1cc19bd0316d864b54a
+SHA512: 1a1829704dbf8591f2b642560f6cbe08d60bfa726887002ae7da576f84af38288c465c5b97f92ae516fe5f05d2c1209ae57762d53129ce6c8dcbee0b4041227f
+Section: Tweaks
+Description: App icon and native display name at the Dynamic Island on screenshot, and inside every switcher card (follows card, native card title hidden), iOS 16 rootless
+Name: IslandBadge
+Author: johnie
+
 Package: com.minis.rainbowkeyboard
 Architecture: iphoneos-arm64
 Version: 1.0.26~lite73
