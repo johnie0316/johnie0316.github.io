@@ -1131,17 +1131,17 @@ Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
 
 Package: com.johnie.islandbadge
 Architecture: iphoneos-arm64
-Version: 1.3.0
+Version: 1.3.4
 Priority: optional
 Maintainer: johnie
-Installed-Size: 291
+Installed-Size: 292
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
-Filename: debs/com.johnie.islandbadge_1.3.0_iphoneos-arm64.deb
-Size: 61630
-MD5sum: b5201a83b3886bb676d413705ccb3986
-SHA1: ca722137ca5309330f5b979809266a00871eb45b
-SHA256: f01105f217da2de779ff3ba6697b16c20d34de2cbad1d1cc19bd0316d864b54a
-SHA512: 1a1829704dbf8591f2b642560f6cbe08d60bfa726887002ae7da576f84af38288c465c5b97f92ae516fe5f05d2c1209ae57762d53129ce6c8dcbee0b4041227f
+Filename: debs/com.johnie.islandbadge_1.3.4_iphoneos-arm64.deb
+Size: 64986
+MD5sum: 3c096b97b94a2594fa9972a576c5ca16
+SHA1: a4a996ed4b5ccae9de31a612da4fae09205a6873
+SHA256: 3451dff73d3a823ca3be951738da56639b080fea367922b7d3a3de87229e6f7b
+SHA512: 434ee968dd2b5ab6451166b6c29b8ed88549eb99ed31e066472f430fc8a75df31560622684f72cdac242aca71e996794f4bcbc90665791d1d1cd91e441b5cd14
 Section: Tweaks
 Description: App icon and native display name at the Dynamic Island on screenshot, and inside every switcher card (follows card, native card title hidden), iOS 16 rootless
 Name: IslandBadge
@@ -1308,6 +1308,23 @@ Description: 系统军刀不支持15系统。
 Name: SystemX
 Author: wkk
 icon: https://huayuarc.github.io/icon/systembox.png
+
+Package: com.workbuddy.musicguard
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Maintainer: WorkBuddy
+Installed-Size: 172
+Depends: firmware (>= 16.0), mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.workbuddy.musicguard_1.0.0_iphoneos-arm64.deb
+Size: 12120
+MD5sum: ef46fe8231f05400f88289a33538e5c5
+SHA1: 28c670e3ef934a3fa2e7f9b6ea6f727ede4c6d01
+SHA256: b1f03c5bf170c8034b17d45f2cb9bd94d1c0d452de8b540c60f506bd3c72bafb
+SHA512: 4052681e13fd87bb04214d49f106984a4378d43c639f902e9e83762152862cdabd4acb022b1428607accf6e99d964fa4d6ed8086eac8cbaa26cb7a5cf263a72e
+Section: Tweaks
+Description: Keep background music playing at full volume, silence notification sounds, but keep incoming calls ringing. For Dopamine rootless iOS 16.x.
+Name: MusicGuard (音乐守护)
+Author: WorkBuddy
 
 Package: com.xx.translomatic2026
 Architecture: iphoneos-arm64
