@@ -1202,6 +1202,27 @@ Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay
 Name: Replace5GA
 Author: Sunny-Guo
 
+Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64
+Version: 0.6.1
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.tsangbaby.lucent_0.6.1_iphoneos-arm64.deb
+Size: 83192
+MD5sum: 9cf70b973c0771f1b1b4ffc71e9fae92
+SHA1: e59bd7b05bf70a0f92e09eef61e11ae5925e2fee
+SHA256: 435fbc93ae3c7a20f28cdd2d61a1ff34e7c739d900263b49699a14d23ca8f8d1
+SHA512: e6fc4092bb558234fd8fe5e418d72b5d69b318ec50e1df88a9562900cd0bd3152044b2fd3a9242f4a335deeee91c4fd8cbaece37715975300afae57462f9801a
+Section: Tweaks
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
 Package: com.wkk.copylogx
 Architecture: iphoneos-arm64
 Version: 1.2-3
